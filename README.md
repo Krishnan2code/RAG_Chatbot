@@ -1,4 +1,4 @@
-# RAG Chatbot Demo
+# RAG Chatbot 
 
 This project demonstrates a Retrieval-Augmented Generation (RAG) chatbot implemented with the following features:  
 **FastAPI** backend (`endpoint.py`). Exposes an `/ask` endpoint.  
